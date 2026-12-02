@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/pantallaAzul"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#3b7a2a">
+
+    <!-- ZONA PRINCIPAL DE LOS PADS -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingStart="12dp"
+        android:paddingEnd="48dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="8dp">
+
+        <GridLayout
+            android:id="@+id/contenedorPads"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:alignmentMode="alignMargins"
+            android:columnCount="3"
+            android:rowCount="2"
+            android:clipChildren="false"
+            android:clipToPadding="false" />
+
+    </FrameLayout>
+
+    <!-- SLIDER DE BLOQUEO -->
+    <FrameLayout
+        android:id="@+id/contenedorBloqueo"
+        android:layout_width="40dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center_vertical|end"
+        android:layout_marginEnd="4dp"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <ImageView
+            android:id="@+id/fondoSliderBloqueo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/slider_bloqueo"
+            android:scaleType="fitCenter"
+            android:contentDescription="Barra de bloqueo" />
+
+        <ImageView
+            android:id="@+id/controlSliderBloqueo"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:src="@drawable/candado_cerrado"
+            android:scaleType="fitCenter"
+            android:contentDescription="Control de bloqueo" />
+
+    </FrameLayout>
+
+    <!-- BOTON DE MENU -->
+    <ImageButton
+        android:id="@+id/btnMenu"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:layout_gravity="top|start"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="Abrir menú"
+        android:scaleType="fitCenter"
+        android:src="@drawable/icono_menu"
+        android:visibility="gone"
+        android:elevation="10dp" />
+
+    <!-- BARRA MENU COMPLETA -->
+    <FrameLayout
+        android:id="@+id/barraCompleta"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_gravity="top"
+        android:visibility="gone"
+        android:elevation="8dp"
+        android:clipChildren="false">
+
+        <!-- FONDO BARRA MENU VERDE -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/barra_menu_verde"
+            android:scaleType="fitXY"
+            android:contentDescription="@null" />
+
+        <!-- BOTONES DEL MENU -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="46dp"
+            android:paddingEnd="4dp">
+
+            <ImageButton
+                android:id="@+id/btnPresetInicial"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:contentDescription="Preset azul"
+                android:scaleType="fitCenter"
+                android:src="@drawable/preset_1" />
+
+            <ImageButton
+                android:id="@+id/btnPresetVerde"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:contentDescription="Preset verde"
+                android:scaleType="fitCenter"
+                android:src="@drawable/preset_2" />
+
+            <ImageButton
+                android:id="@+id/btnPresetMorado"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:contentDescription="Preset morado"
+                android:scaleType="fitCenter"
+                android:src="@drawable/preset_3" />
+
+            <ImageButton
+                android:id="@+id/btnTutorial"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:contentDescription="Tutorial"
+                android:scaleType="fitCenter"
+                android:src="@drawable/icono_tutorial" />
+
+            <ImageButton
+                android:id="@+id/btnPads6"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:contentDescription="Seis pads"
+                android:scaleType="fitCenter"
+                android:src="@drawable/icono_6" />
+
+            <ImageButton
+                android:id="@+id/btnPads8"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:contentDescription="Ocho pads"
+                android:scaleType="fitCenter"
+                android:src="@drawable/icono_8" />
+
+            <ImageButton
+                android:id="@+id/btnBiblioteca"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:contentDescription="Biblioteca"
+                android:scaleType="fitCenter"
+                android:src="@drawable/icono_biblioteca" />
+
+            <ImageButton
+                android:id="@+id/btnVolverInicio"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:contentDescription="Volver al inicio"
+                android:scaleType="fitCenter"
+                android:src="@drawable/icono_flecha" />
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</FrameLayout>

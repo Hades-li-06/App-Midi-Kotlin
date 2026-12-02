@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#314d78"
+    android:clipToPadding="false"
+    android:scrollbars="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="24dp"
+        android:paddingBottom="24dp"
+        android:background="#314d78">
+
+        <!-- TITULO -->
+
+        <TextView
+            android:id="@+id/txtTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MIDI APP CONTROLLER"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- SUBTITULO -->
+
+        <TextView
+            android:id="@+id/txtSubtitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selecciona"
+            android:textColor="#AAB5CC"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- BOTON INICIAL AZUL-->
+
+        <Button
+            android:id="@+id/btnInicio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="58dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="14dp"
+            android:text="INICIO"
+            android:textColor="#314d78"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="@drawable/fondo_boton_inicio"
+            android:backgroundTint="@null"
+            android:elevation="4dp"/>
+
+        <!-- BOTON PRESET VERDE -->
+
+        <Button
+            android:id="@+id/btnPreset1Inicio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="58dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="14dp"
+            android:text="PRESET 1"
+            android:textColor="#314d78"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="@drawable/fondo_boton_inicio"
+            android:backgroundTint="@null"
+            android:elevation="4dp"/>
+
+        <!-- BOTON PRESET MORADO -->
+
+        <Button
+            android:id="@+id/btnPreset3Inicio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="58dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="14dp"
+            android:text="PRESET 2"
+            android:textColor="#314d78"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="@drawable/fondo_boton_inicio"
+            android:backgroundTint="@null"
+            android:elevation="4dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
